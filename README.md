@@ -51,7 +51,7 @@ A more complex model did not predict better. Popularity and score matter, but th
 
 | File | Content |
 |---|---|
-| `Exam_05_AhmedAli_Morgane.ipynb` | Scraping, annotation, feature engineering, models and plots |
+| `Shojo_Live_Action_Analysis.ipynb` | Scraping, annotation, feature engineering, models and plots |
 | `dataset_shojo_mangas_v2.csv` | The 991 scraped and hand-annotated titles |
 | `Are_Shojo_s_Live_Action_Adaptations_All_the_Same.pdf` | Written report (English) |
 
@@ -59,7 +59,7 @@ A more complex model did not predict better. Popularity and score matter, but th
 
 ```bash
 pip install pandas numpy matplotlib seaborn requests beautifulsoup4 scikit-learn jupyter
-jupyter notebook Exam_05_AhmedAli_Morgane.ipynb
+jupyter notebook Shojo_Live_Action_Analysis.ipynb
 ```
 
 The dataset is included, so the scraping cells do not need to be run again.
